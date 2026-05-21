@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atividade de Templates</title>
+</head>
+<body>
+    <h2>1 e 2. Saudação, Nome e Idade</h2>
+    <p>Olá, {{ nome }}</p>
+    <p>Idade: {{ idade }} anos</p>
+    
+    <hr>
+
+    <h2>3. Dados do Usuário </h2>
+    <p>Nome do Usuário: {{ usuario.nome }}</p>
+    <p>E-mail do Usuário: {{ usuario.email }}</p>
+    
+    <hr>
+
+    <h2>4. Lista de Alunos</h2>
+    {% for aluno in alunos %}
+        <p>{{ loop.index }} - Aluno: {{ aluno }}</p>
+    {% endfor %}
+    
+    <hr>
+
+    <h2>5. Resultado </h2>
+    <p>Nota final: {{ nota }}</p>
+    {% if nota >= 7 %}
+        <p>Status: <strong>Aprovado</strong></p>
+    {% else %}
+        <p>Status: <strong>Reprovado</strong></p>
+    {% endif %}
+</body>
+</html>
